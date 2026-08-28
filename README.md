@@ -1,3 +1,5 @@
+
+
 # [LoveAudit — 终身伴侣适配度评估系统](https://auditlove.com)
 
 TA真的适合和你携手一生吗？
@@ -29,7 +31,7 @@ TA真的适合和你携手一生吗？
 | Frontend | Next.js 16, React 19, TypeScript |
 | State | Zustand (localStorage persist) |
 | Styling | Tailwind CSS 4, Radix UI, Framer Motion |
-| Backend | FastAPI, Python 3.12+ |
+| Backend | FastAPI, Python 3.10+ |
 | LLM | OpenAI-compatible API |
 | Deployment | Docker Compose, Nginx, Cloudflare |
 
